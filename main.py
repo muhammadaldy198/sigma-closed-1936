@@ -31,4 +31,5 @@ def S(n):
  for p in set(o):r*=(p**(o.count(p)+1)-1)//(p-1)
  return r
 f=os.listdir("/input")[0];os.makedirs("/output",exist_ok=1)
+
 open("/output/"+f[:-3]+".out","w").write("\n".join(map(str,map(S,map(int,open("/input/"+f).read().split()[1:]))))+"\n")
