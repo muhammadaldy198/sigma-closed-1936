@@ -28,7 +28,8 @@ def F(n,o):
   else:d=R(n);F(d,o);F(n//d,o)
 def S(n):
  o=[];F(n,o);r=1
- for p in set(o):r*=(p**(o.count(p)+1)-1)//(p-1)
+ for p in set(o):
+  r*=(p**(o.count(p)+1)-1)//(p-1)
  return r
 f=os.listdir("/input")[0];os.makedirs("/output",exist_ok=1)
 
